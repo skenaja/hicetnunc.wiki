@@ -1,7 +1,7 @@
 * [Home](https://github.com/hicetnunc2000/hicetnunc/wiki)
 
 **Minting Guide**
-* [Intro](https://github.com/hicetnunc2000/hicetnunc/wiki/Introduction)
+* [Introduction](https://github.com/hicetnunc2000/hicetnunc/wiki/Introduction)
 * [How to mint 🌿](https://github.com/hicetnunc2000/hicetnunc/wiki/How-to-mint-🌿)
 * [How to swap 🔃](https://github.com/hicetnunc2000/hicetnunc/wiki/How-to-swap-🔃)
 * [How to cancel ❌](https://github.com/hicetnunc2000/hicetnunc/wiki/How-to-cancel-❌)
@@ -17,3 +17,7 @@
 * [Edit your profile](https://github.com/hicetnunc2000/hicetnunc/wiki/Edit-your-profile)
 * [hDAO](https://github.com/hicetnunc2000/hicetnunc/wiki/hDAO)
 * [Contributing](https://github.com/hicetnunc2000/hicetnunc/wiki/Contributing)
+* [Beware Copyminters!](https://github.com/hicetnunc2000/hicetnunc/wiki/Beware-copyminters!)
+
+**Misc**
+* [NFT Creators' Code of Conduct](https://github.com/hicetnunc2000/hicetnunc/wiki/NFT-Creators-Code-of-Conduct)
